@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleShop — Интернет-магазин одежды</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo"><span class="logo-accent">Style</span>Shop</a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link active">Новинки</a></li>
+          <li><a href="#catalog" class="nav-link">Женщинам</a></li>
+          <li><a href="#catalog" class="nav-link">Мужчинам</a></li>
+          <li><a href="#promo" class="nav-link">Аксессуары</a></li>
+          <li><a href="#promo" class="nav-link">Распродажа</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form" role="search">
+          <label for="site-search" class="visually-hidden">Поиск товаров</label>
+          <input type="search" id="site-search" class="search-input" placeholder="Поиск...">
+          <button type="submit" class="search-btn" aria-label="Найти">🔍</button>
+        </form>
+        <button type="button" class="icon-btn" aria-label="Избранное">♡</button>
+        <button type="button" class="icon-btn cart-btn" aria-label="Корзина">
+          🛒<span class="cart-badge">2</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg">
+        <img src="images/banner.jpg" alt="Девушка в бежевом пальто и чёрной шляпе" class="hero-img">
+      </div>
+      <div class="container hero-content">
+        <h1 id="hero-title" class="hero-title">Стиль, который вдохновляет</h1>
+        <p class="hero-subtitle">Новая весенняя коллекция уже в продаже. Скидка до 30% на первый заказ</p>
+        <a href="#catalog" class="btn btn-primary">Смотреть коллекцию</a>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="container catalog-layout">
+
+        <aside class="filters-sidebar" aria-label="Фильтры товаров">
+          <h2 class="sidebar-title">Фильтры</h2>
+
+          <div class="filter-group">
+            <h3 class="filter-heading">Категория</h3>
+            <ul class="filter-list">
+              <li><label class="checkbox-label"><input type="checkbox" checked><span>Верхняя одежда</span></label></li>
+              <li><label class="checkbox-label"><input type="checkbox"><span>Платья</span></label></li>
+              <li><label class="checkbox-label"><input type="checkbox" checked><span>Повседневное</span></label></li>
+              <li><label class="checkbox-label"><input type="checkbox"><span>Обувь</span></label></li>
+            </ul>
+          </div>
+
+          <div class="filter-group">
+            <h3 class="filter-heading">Цена, ₽</h3>
+            <div class="price-inputs">
+              <input type="number" value="1000" min="0" aria-label="Цена от">
+              <span>—</span>
+              <input type="number" value="25000" min="0" aria-label="Цена до">
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3 class="filter-heading">Размер</h3>
+            <div class="size-grid">
+              <label class="size-chip"><input type="checkbox"><span>XS</span></label>
+              <label class="size-chip"><input type="checkbox" checked><span>S</span></label>
+              <label class="size-chip"><input type="checkbox" checked><span>M</span></label>
+              <label class="size-chip"><input type="checkbox"><span>L</span></label>
+              <label class="size-chip"><input type="checkbox"><span>XL</span></label>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-outline">Применить</button>
+        </aside>
+        <div class="catalog-content">
+          <div class="catalog-header">
+            <h2 class="section-title">Популярные товары</h2>
+            <p class="catalog-count">Показано 4 товара</p>
+          </div>
+
+          <div class="products-grid">
+            <article class="product-card" data-tag="Хит">
+              <div class="product-media">
+                <img src="images/coat.jpg" alt="Классическое бежевое пальто" class="product-img">
+                <button type="button" class="fav-btn" aria-label="В избранное">♡</button>
+              </div>
+              <div class="product-body">
+                <span class="product-category">Женская одежда</span>
+                <h3 class="product-title"><a href="#">Классическое пальто</a></h3>
+                <div class="product-footer">
+                  <span class="product-price">8 990 ₽</span>
+                  <button type="button" class="btn btn-primary btn-sm">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-tag="Новинка">
+              <div class="product-media">
+                <img src="images/hoodie.jpg" alt="Светло-серое худи оверсайз" class="product-img">
+                <button type="button" class="fav-btn" aria-label="В избранное">♡</button>
+              </div>
+              <div class="product-body">
+                <span class="product-category">Унисекс</span>
+                <h3 class="product-title"><a href="#">Худи оверсайз</a></h3>
+                <div class="product-footer">
+                  <span class="product-price">4 200 ₽</span>
+                  <button type="button" class="btn btn-primary btn-sm">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-tag="-20%">
+              <div class="product-media">
+                <img src="images/dress.jpg" alt="Чёрное вечернее платье" class="product-img">
+                <button type="button" class="fav-btn" aria-label="В избранное">♡</button>
+              </div>
+              <div class="product-body">
+                <span class="product-category">Женская одежда</span>
+                <h3 class="product-title"><a href="#">Вечернее платье</a></h3>
+                <div class="product-footer">
+                  <span class="product-price">6 450 ₽</span>
+                  <button type="button" class="btn btn-primary btn-sm">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-tag="Выбор недели">
+              <div class="product-media">
+                <img src="images/sneakers.jpg" alt="Белые классические кеды" class="product-img">
+                <button type="button" class="fav-btn" aria-label="В избранное">♡</button>
+              </div>
+              <div class="product-body">
+                <span class="product-category">Обувь</span>
+                <h3 class="product-title"><a href="#">Классические кеды</a></h3>
+                <div class="product-footer">
+                  <span class="product-price">5 100 ₽</span>
+                  <button type="button" class="btn btn-primary btn-sm">В корзину</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="promo" class="promo-section" aria-label="Специальные предложения">
+      <div class="container promo-grid">
+        <article class="promo-card promo-pink">
+          <div class="promo-text">
+            <h3>Новая коллекция</h3>
+            <p>Яркие акценты для вашего гардероба</p>
+            <a href="#catalog" class="promo-link">Перейти &rarr;</a>
+          </div>
+          <img src="images/promo-new.jpg" alt="Новая весенняя коллекция" class="promo-img">
+        </article>
+
+        <article class="promo-card promo-blue">
+          <div class="promo-text">
+            <h3>Скидки до 50%</h3>
+            <p>Финальная распродажа базовых моделей</p>
+            <a href="#catalog" class="promo-link">Смотреть &rarr;</a>
+          </div>
+          <img src="images/promo-sale.jpg" alt="Скидки до 50 процентов" class="promo-img">
+        </article>
+
+        <article class="promo-card promo-amber">
+          <div class="promo-text">
+            <h3>Аксессуары</h3>
+            <p>Сумки, ремни и головные уборы</p>
+            <a href="#catalog" class="promo-link">Выбрать &rarr;</a>
+          </div>
+          <img src="images/promo-accessories.jpg" alt="Стильные аксессуары" class="promo-img">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#" class="logo footer-logo"><span class="logo-accent">Style</span>Shop</a>
+        <p class="footer-desc">Современный интернет-магазин базовой и трендовой одежды с быстрой доставкой по всей стране.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Покупателям</h4>
+        <ul class="footer-links">
+          <li><a href="#">Доставка и оплата</a></li>
+          <li><a href="#">Возврат и обмен</a></li>
+          <li><a href="#">Таблица размеров</a></li>
+          <li><a href="#">Подарочные карты</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>О компании</h4>
+        <ul class="footer-links">
+          <li><a href="#">О бренде StyleShop</a></li>
+          <li><a href="#">Адреса магазинов</a></li>
+          <li><a href="#">Контакты</a></li>
+          <li><a href="#">Политика конфиденциальности</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Мы на связи</h4>
+        <p class="footer-contact">+7 (800) 555-35-35</p>
+        <p class="footer-contact">support@styleshop.ru</p>
+        <div class="socials">
+          <a href="#" class="social-link" aria-label="Telegram">TG</a>
+          <a href="#" class="social-link" aria-label="ВКонтакте">VK</a>
+          <a href="#" class="social-link" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 StyleShop. Лабораторная работа №6</p>
+    </div>
+  </footer>
+
+</body>
+</html>
