@@ -310,3 +310,6 @@ body {
 main {
   flex-grow: 1;
 }
+.site-footer {
+  margin-top: auto;
+}
