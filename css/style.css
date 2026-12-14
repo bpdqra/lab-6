@@ -301,3 +301,12 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .hero-title { font-size: 30px; }
   .products-grid, .footer-grid { grid-template-columns: 1fr; }
 }
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+}
